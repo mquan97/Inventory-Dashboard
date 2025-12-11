@@ -23,7 +23,7 @@ export default async function Home() {
               href="/sign-in"
               className="bg-purple-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-purple-700 transition-colors"
             >
-              Sign In
+              Sign Out
             </Link>
           </div>
         ) : (
